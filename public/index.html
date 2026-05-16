@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azure IA</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2> Azure IA</h2>
+
+        <input 
+            type="text" 
+            id="imageURL" 
+            placeholder="Pega la URL de la imagen aquí"
+            oninput="previsualizarImagen()"
+        >
+
+        <div class="botones">
+            <button class="btn-imagen" onclick="analizarImagen()"> Analizar Imagen</button>
+            <button class="btn-ocr"    onclick="leerTexto()"> Leer Texto (OCR)</button>
+        </div>
+
+        <!-- Panel de dos columnas -->
+        <div class="panel">
+            <div class="preview-box" id="previewBox">
+                <img id="preview" src="" alt="Preview">
+            </div>
+            <div class="resultado-box" id="resultado">
+                El resultado aparecerá aquí...
+            </div>
+        </div>
+    </div>
+
+   <script src="./script.js"></script>
+</body>
+</html>
